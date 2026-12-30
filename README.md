@@ -51,6 +51,7 @@ An end-to-end local AI production studio turning long-form YouTube videos, podca
 
 | Project | What it is | Stack |
 | :--- | :--- | :--- |
+| **[LankaScribe (Sinhala AI)](https://github.com/dmcpofficial/yt-local-transcriber)** | 100% local YouTube MP3 downloader & Sinhala (සිංහල) / multilingual AI transcriber — Auto Web UI & CLI, zero cloud APIs | Python · FastAPI · CUDA · faster-whisper · Tailwind · yt-dlp · FFmpeg |
 | **[MedCore PRMS](https://github.com/dmcpofficial/patient-record-system)** | Hardened hospital patient-record dashboard — prepared SQL, CSRF, bcrypt, live stats | PHP · MySQL · JS |
 | **[CTF Search](https://github.com/dmcpofficial/ctf-search)** | Zero-dependency CTF cheat-sheet manager — Desktop GUI, local web app, regex CLI, 25 notes | Python · Tkinter |
 | **[Optical File Transfer](https://github.com/dmcpofficial/optical-file-transfer)** | Screen-to-camera air-gap transfer on an 8-color matrix with Reed-Solomon FEC *(WIP)* | Python · OpenCV · NumPy |
