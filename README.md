@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./banner.svg" alt="Chamod Pasindu — @dmcpofficial" width="100%" />
+<img src="./banner.svg" alt="Pasindu Dissanayaka — @dmcpofficial" width="100%" />
 
 <br/><br/>
 
@@ -15,7 +15,7 @@
 
 ### About Me
 
-Hi, I'm **Chamod Pasindu** (`@dmcpofficial`) — a developer focused on **local-first AI media pipelines**, **GPU-accelerated video automation**, and **practical creator workflows**.
+Hi, I'm **Pasindu Dissanayaka** (`@dmcpofficial`) — a developer focused on **local-first AI media pipelines**, **GPU-accelerated video automation**, and **practical creator workflows**.
 
 I enjoy building fast, self-hosted studio tools that turn hours of repetitive manual video editing, captioning, framing, and multi-channel publishing into clean, controllable one-click pipelines running directly on your own hardware.
 
