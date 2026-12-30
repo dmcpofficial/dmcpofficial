@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="280" viewBox="0 0 1280 280" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#09090B"/>
+      <stop offset="55%" stop-color="#0D0D12"/>
+      <stop offset="100%" stop-color="#09090B"/>
+    </linearGradient>
+    <radialGradient id="g1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(210 140) rotate(10) scale(440 200)">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1060 95) rotate(-14) scale(340 160)">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#27272A" stroke-opacity="0.35" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="280" rx="18" fill="url(#bg)"/>
+  <rect width="1280" height="280" rx="18" fill="url(#grid)"/>
+  <rect width="1280" height="280" rx="18" fill="url(#g1)"/>
+  <rect width="1280" height="280" rx="18" fill="url(#g2)"/>
+  <rect x="1" y="1" width="1278" height="278" rx="17" stroke="#27272A" stroke-width="1.5"/>
+
+  <!-- Left Identity Block -->
+  <g transform="translate(64, 58)">
+    <rect x="0" y="0" width="60" height="60" rx="14" fill="#060609" stroke="#6366F1" stroke-opacity="0.65" stroke-width="1.5"/>
+    <path d="M15 16 C15 13.4 17.8 11.7 20.1 13 L40.2 24.4 L15 35.8 Z" fill="#6366F1"/>
+    <path d="M15 39.6 L42 27.4 L45.6 29.5 C47.9 30.8 47.9 34.1 45.6 35.4 L20.1 49.8 C17.8 51.1 15 49.4 15 46.8 Z" fill="#8B5CF6"/>
+    <path d="M42.5 9 L44 12.6 L47.5 14 L44 15.4 L42.5 19 L41 15.4 L37.5 14 L41 12.6 Z" fill="#38BDF8"/>
+    <path d="M48.5 17.5 L49.4 19.8 L51.8 20.8 L49.4 21.8 L48.5 24 L47.6 21.8 L45.2 20.8 L47.6 19.8 Z" fill="#10B981"/>
+
+    <text x="78" y="29" fill="#FAFAFA" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="36" font-weight="800" letter-spacing="-0.8">Chamod Pasindu</text>
+    <text x="80" y="56" fill="#A1A1AA" font-family="JetBrains Mono, Consolas, monospace" font-size="14" font-weight="500">@dmcpofficial  •  AI Media Automation &amp; Full-Stack Builder</text>
+  </g>
+
+  <!-- Focus Pills -->
+  <g transform="translate(64, 152)">
+    <rect x="0" y="0" width="194" height="34" rx="8" fill="#111113" stroke="#27272A"/>
+    <circle cx="16" cy="17" r="4" fill="#6366F1"/>
+    <text x="29" y="22" fill="#E4E4E7" font-family="JetBrains Mono, Consolas, monospace" font-size="12" font-weight="600">AI Video Pipelines</text>
+
+    <rect x="206" y="0" width="192" height="34" rx="8" fill="#111113" stroke="#27272A"/>
+    <circle cx="222" cy="17" r="4" fill="#10B981"/>
+    <text x="235" y="22" fill="#E4E4E7" font-family="JetBrains Mono, Consolas, monospace" font-size="12" font-weight="600">GPU FFmpeg / NVENC</text>
+
+    <rect x="410" y="0" width="214" height="34" rx="8" fill="#111113" stroke="#27272A"/>
+    <circle cx="426" cy="17" r="4" fill="#38BDF8"/>
+    <text x="439" y="22" fill="#E4E4E7" font-family="JetBrains Mono, Consolas, monospace" font-size="12" font-weight="600">Local-First Creator Tools</text>
+  </g>
+
+  <text x="64" y="228" fill="#71717A" font-family="JetBrains Mono, Consolas, monospace" font-size="12">PYTHON  •  FASTAPI  •  CUDA WHISPER  •  GOOGLE GEMINI  •  MEDIAPIPE  •  PLAYWRIGHT</text>
+
+  <!-- Right Minimal Studio Card -->
+  <g transform="translate(930, 52)">
+    <rect x="0" y="0" width="286" height="176" rx="14" fill="#111113" stroke="#27272A" stroke-width="1.5"/>
+    <circle cx="20" cy="20" r="4" fill="#F43F5E"/>
+    <circle cx="34" cy="20" r="4" fill="#F59E0B"/>
+    <circle cx="48" cy="20" r="4" fill="#10B981"/>
+    <text x="66" y="24" fill="#71717A" font-family="JetBrains Mono, Consolas, monospace" font-size="10">profile.json</text>
+    <line x1="0" y1="36" x2="286" y2="36" stroke="#27272A"/>
+
+    <text x="18" y="62" fill="#818CF8" font-family="JetBrains Mono, Consolas, monospace" font-size="12">"focus"</text>
+    <text x="78" y="62" fill="#A1A1AA" font-family="JetBrains Mono, Consolas, monospace" font-size="12">:</text>
+    <text x="90" y="62" fill="#34D399" font-family="JetBrains Mono, Consolas, monospace" font-size="12">"AI Video Studio"</text>
+
+    <text x="18" y="88" fill="#818CF8" font-family="JetBrains Mono, Consolas, monospace" font-size="12">"flagship"</text>
+    <text x="98" y="88" fill="#A1A1AA" font-family="JetBrains Mono, Consolas, monospace" font-size="12">:</text>
+    <text x="110" y="88" fill="#FAFAFA" font-family="JetBrains Mono, Consolas, monospace" font-size="12">"clip-factory"</text>
+
+    <text x="18" y="114" fill="#818CF8" font-family="JetBrains Mono, Consolas, monospace" font-size="12">"hardware"</text>
+    <text x="98" y="114" fill="#A1A1AA" font-family="JetBrains Mono, Consolas, monospace" font-size="12">:</text>
+    <text x="110" y="114" fill="#FFE600" font-family="JetBrains Mono, Consolas, monospace" font-size="12">"CUDA + NVENC"</text>
+
+    <text x="18" y="140" fill="#818CF8" font-family="JetBrains Mono, Consolas, monospace" font-size="12">"ethos"</text>
+    <text x="78" y="140" fill="#A1A1AA" font-family="JetBrains Mono, Consolas, monospace" font-size="12">:</text>
+    <text x="90" y="140" fill="#38BDF8" font-family="JetBrains Mono, Consolas, monospace" font-size="12">"Local-First"</text>
+  </g>
+</svg>
